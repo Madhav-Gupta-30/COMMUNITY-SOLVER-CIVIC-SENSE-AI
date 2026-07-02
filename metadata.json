@@ -1,0 +1,10 @@
+{
+  "name": "Citizen Complaint Tracker",
+  "description": "A comprehensive citizen complaint and civic issue tracking system with geolocation, severity levels, department routing, and AI-powered categorization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

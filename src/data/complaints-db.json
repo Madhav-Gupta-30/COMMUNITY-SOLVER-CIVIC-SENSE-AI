@@ -1,0 +1,163 @@
+[
+  {
+    "id": "comp_1",
+    "title": "Severe Pothole on Sector 15 Crossing",
+    "description": "There is a huge pothole right in the middle of Sector 15 main crossing near the market. It is about 8 inches deep and is causing scooties and cars to swerve dangerously into oncoming traffic. Needs immediate patching before monsoons.",
+    "category": "Roads & Infrastructure",
+    "priority": "high",
+    "status": "In Progress",
+    "department": "Roads & Infrastructure",
+    "submittedAt": "2026-06-25T14:47:32.000Z",
+    "submittedBy": {
+      "email": "kritijindal03@gmail.com",
+      "name": "Kriti Jindal"
+    },
+    "location": {
+      "lat": 28.4595,
+      "lng": 77.0266,
+      "address": "Sector 15 Main Crossing, Gurugram, Haryana"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1599740831144-530be89c8a90?auto=format&fit=crop&w=600&q=80",
+    "upvotes": 42,
+    "downvotes": 1,
+    "votedUsers": {
+      "kritijindal03@gmail.com": "up",
+      "rajesh.sharma@example.com": "up"
+    },
+    "verifiedUsers": {
+      "kritijindal03@gmail.com": true,
+      "rajesh.sharma@example.com": true
+    },
+    "comments": [
+      {
+        "id": "comm_1",
+        "userId": "dept_potholes",
+        "userName": "Vikram Malhotra (Dept Head)",
+        "userRole": "department",
+        "text": "Our road crew has been dispatched to assess the site in Sector 15. We have put up temporary barricades.",
+        "createdAt": "2026-06-26T14:47:32.000Z"
+      },
+      {
+        "id": "comm_2",
+        "userId": "kritijindal03@gmail.com",
+        "userName": "Kriti Jindal",
+        "userRole": "citizen",
+        "text": "Thank you for the quick response! The barricades definitely help at night.",
+        "createdAt": "2026-06-27T14:47:32.000Z"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "time_1",
+        "status": "Pending Review",
+        "notes": "Complaint submitted by citizen.",
+        "updatedAt": "2026-06-25T14:47:32.000Z",
+        "updatedBy": "Kriti Jindal"
+      },
+      {
+        "id": "time_2",
+        "status": "Assigned to Department",
+        "notes": "Routed to Roads & Infrastructure department.",
+        "updatedAt": "2026-06-25T20:47:32.000Z",
+        "updatedBy": "Officer Aditya Roy"
+      },
+      {
+        "id": "time_3",
+        "status": "In Progress",
+        "notes": "Crew dispatched. Asphalt patching scheduled for tomorrow morning.",
+        "updatedAt": "2026-06-26T14:47:32.000Z",
+        "updatedBy": "Vikram Malhotra"
+      }
+    ],
+    "progressNote": "Asphalt crew scheduled for Tuesday morning."
+  },
+  {
+    "id": "comp_2",
+    "title": "Illegal Garbage Dumping near Sector 14 Park",
+    "description": "Someone left several bags of household waste and old plastic materials right near the entrance of Sector 14 Park. It is attracting stray dogs and smells terrible, completely ruining the walking track experience.",
+    "category": "Sanitation & Waste Management",
+    "priority": "medium",
+    "status": "Assigned to Department",
+    "department": "Sanitation & Waste Management",
+    "submittedAt": "2026-06-27T14:47:32.000Z",
+    "submittedBy": {
+      "email": "rajesh.sharma@example.com",
+      "name": "Rajesh Sharma"
+    },
+    "location": {
+      "lat": 28.4682,
+      "lng": 77.0125,
+      "address": "Sector 14 Public Park, Gurugram, Haryana"
+    },
+    "imageUrl": "https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=600&q=80",
+    "upvotes": 18,
+    "downvotes": 0,
+    "votedUsers": {
+      "rajesh.sharma@example.com": "up"
+    },
+    "verifiedUsers": {
+      "rajesh.sharma@example.com": true
+    },
+    "comments": [],
+    "timeline": [
+      {
+        "id": "time_1_b",
+        "status": "Pending Review",
+        "notes": "Complaint submitted by citizen.",
+        "updatedAt": "2026-06-27T14:47:32.000Z",
+        "updatedBy": "Rajesh Sharma"
+      },
+      {
+        "id": "time_2_b",
+        "status": "Assigned to Department",
+        "notes": "Assigned to Sanitation team.",
+        "updatedAt": "2026-06-27T18:47:32.000Z",
+        "updatedBy": "Officer Aditya Roy"
+      }
+    ]
+  },
+  {
+    "id": "comp_3",
+    "title": "Water Pipeline Leakage on MG Road",
+    "description": "Clean drinking water has been bubbling up through the road pavement near the metro station on MG Road since this morning. Thousands of gallons of drinking water are being wasted and flooding the pedestrian pathway.",
+    "category": "Water & Power Utilities",
+    "priority": "high",
+    "status": "Resolved",
+    "submittedAt": "2026-06-28T03:47:32.000Z",
+    "submittedBy": {
+      "email": "kritijindal03@gmail.com",
+      "name": "Kriti Jindal"
+    },
+    "location": {
+      "lat": 28.4485,
+      "lng": 77.0601,
+      "address": "MG Road Metro Station, Gurugram, Haryana"
+    },
+    "upvotes": 12,
+    "downvotes": 0,
+    "votedUsers": {
+      "kritijindal03@gmail.com": "up"
+    },
+    "verifiedUsers": {
+      "jane.citizen@example.com": true
+    },
+    "comments": [],
+    "timeline": [
+      {
+        "id": "time_1_c",
+        "status": "Pending Review",
+        "notes": "Complaint submitted by citizen. Location verified via GPS.",
+        "updatedAt": "2026-06-28T03:47:32.000Z",
+        "updatedBy": "Kriti Jindal"
+      },
+      {
+        "id": "time_1782666146308",
+        "status": "Resolved",
+        "notes": "Issue resolved successfully by municipal road crew.",
+        "updatedAt": "2026-06-28T17:02:26.308Z",
+        "updatedBy": "Officer Aditya Roy"
+      }
+    ],
+    "progressNote": "Issue resolved successfully by municipal road crew."
+  }
+]
